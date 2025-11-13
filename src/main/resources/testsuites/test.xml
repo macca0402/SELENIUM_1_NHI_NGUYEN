@@ -1,0 +1,26 @@
+<suite name="TestSuite1" parallel="methods" thread-count="6">
+    <listeners>
+        <listener class-name="utilities.AppListener"/>
+    </listeners>
+
+    <test name="Railway">
+        <classes>
+            <class name="login.TC01" />
+            <class name="login.TC02" />
+            <class name="login.TC03" />
+            <class name="login.TC04" />
+            <class name="login.TC05" />
+            <class name="login.TC06" />
+            <class name="register.TC07" />
+            <class name="login.TC08" />
+            <class name="login.TC09" />
+            <class name="register.TC10" />
+            <class name="register.TC11" />
+            <class name="forgotpassword.TC12" />
+            <class name="forgotpassword.TC13" />
+            <class name="bookticket.TC14" />
+            <class name="timetable.TC15" />
+            <class name="myticket.TC16" />
+        </classes>
+    </test>
+</suite>
